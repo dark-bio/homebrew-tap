@@ -2,25 +2,25 @@
 class ArkCliDev < Formula
   desc "Command line interface to Ark enclaves"
   homepage "https://dark.bio"
-  version "0.5.1-dev.63"
+  version "0.5.1-dev.64"
   license "BSD-3-Clause"
 
   depends_on :macos
   conflicts_with "ark-cli", because: "both install the ark command"
 
   on_arm do
-    url "https://github.com/dark-bio/cli/releases/download/v0.5.1-dev.63/ark-0.5.1-dev.63-macos-arm64", using: :nounzip
-    sha256 "a77de34626d54ba412bd303f72a83b6279cbc19917e4c2a4f2cc478f559d0e4f"
+    url "https://github.com/dark-bio/cli/releases/download/v0.5.1-dev.64/ark-0.5.1-dev.64-macos-arm64", using: :nounzip
+    sha256 "27a6139ce796d222c4b5e34cb6f2ab4d186f3f73ae2281ef4f019b72e1aab0cf"
   end
 
   on_intel do
-    url "https://github.com/dark-bio/cli/releases/download/v0.5.1-dev.63/ark-0.5.1-dev.63-macos-amd64", using: :nounzip
-    sha256 "1ab5a2f0357bcd834a6bfa703f18f159e3bcd77ff022b4a44bdccabc8ed89534"
+    url "https://github.com/dark-bio/cli/releases/download/v0.5.1-dev.64/ark-0.5.1-dev.64-macos-amd64", using: :nounzip
+    sha256 "7eefa33869a1e1c0e76916c4039af5461c65f3601fbbe81745f7353b1bffc410"
   end
 
   resource "licenses" do
-    url "https://github.com/dark-bio/cli/releases/download/v0.5.1-dev.63/LICENSES.txt", using: :nounzip
-    sha256 "3fcaea885666b35192b3be02c23c9aef90d3df81d59ad068e377a91f62700554"
+    url "https://github.com/dark-bio/cli/releases/download/v0.5.1-dev.64/LICENSES.txt", using: :nounzip
+    sha256 "d03449fd23fcc8e1896dfa570ca68e59689e368a7cee5626ec350acb68711a9d"
   end
 
   # Keep the command name stable and retain dependency notices beside the package.
