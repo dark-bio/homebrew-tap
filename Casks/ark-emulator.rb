@@ -2,9 +2,9 @@
 cask "ark-emulator" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.4.0"
-  sha256 arm:   "e9f450ea1693ef2850f0975d2bdb76c67ef0a11581b6df93fb0dd92ec6ec8ca6",
-         intel: "14f265beb7538b0c7179681b36f7de4c6781609ac3f3efeab765bd32084c0083"
+  version "0.4.1"
+  sha256 arm:   "5d2dee59d65780eba31baba514321769db7d79643e89ce7d1b63f118a16357a7",
+         intel: "c5127a410bf79179382591299df744893f8d447d4fd71685368582837bfaaa14"
 
   url "https://github.com/dark-bio/emulator/releases/download/v#{version}/ark-emulator-#{version}-macos-#{arch}.dmg"
   name "Ark Emulator"
